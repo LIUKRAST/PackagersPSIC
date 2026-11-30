@@ -133,8 +133,7 @@ dependencies {
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
 
-    implementation("net.liukrast:compat_manager-${minecraft_version}:${compat_manager_version}")
-    jarJar("net.liukrast:compat_manager-${minecraft_version}:[${compat_manager_version},)")
+    implementation(jarJar("net.liukrast:compat_manager-${minecraft_version}:${compat_manager_version}") { version { strictly "[${compat_manager_version},2.0.0)"; prefer "${compat_manager_version}" } })
 
     localRuntime("maven.modrinth:createfluidlogistic:${fluid_logistics_version}")
 }
