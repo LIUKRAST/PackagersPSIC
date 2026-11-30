@@ -3,9 +3,12 @@
   "minVersion": "0.8",
   "package": "net.liukrast.packagerspsic.mixin",
   "compatibilityLevel": "JAVA_21",
+  "plugin": "net.liukrast.compat.DefaultMixinPlugin",
   "mixins": [
     "PackagerBlockEntityMixin",
-    "PackagerBlockMixin"
+    "PackagerBlockMixin",
+    "compat.fluidlogistics.FluidPackagerBlockEntityMixin",
+    "compat.fluidlogistics.FluidPackagerBlockMixin"
   ],
   "client": [
   ],
