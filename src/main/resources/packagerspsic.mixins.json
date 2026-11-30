@@ -2,8 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "net.liukrast.packagerspsic.mixin",
-  "compatibilityLevel": "JAVA_8",
-  "refmap": "packagerspsic.refmap.json",
+  "compatibilityLevel": "JAVA_21",
   "mixins": [
     "PackagerBlockEntityMixin",
     "PackagerBlockMixin"
